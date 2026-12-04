@@ -16,7 +16,7 @@ The services are paid per call over [x402](https://x402.org) or MPP (USDC on Bas
 
 ## Install
 
-**Claude Code and claude.ai:** three plugins from one marketplace, together with the services' MCP servers: `x402-doctor` and `presign-guard`, and `fizzl`, this repository (the Agent Wallet, Ichimoku Signal, Fizzl Buy and x402 Forge skills). On claude.ai: Plugins → Add → Add marketplace → `Fizzl13/x402-doctor`.
+**Claude Code and claude.ai:** three plugins from one marketplace, together with the services' MCP servers: `x402-doctor` and `presign-guard`, and `fizzl`, this repository (the Agent Wallet, Ichimoku Signal, Fizzl Buy and x402 Forge skills, with the Ichimoku Signal, Fizzl Buy, x402 Forge and Fizzl wallet MCP servers). On claude.ai: Plugins → Add → Add marketplace → `Fizzl13/x402-doctor`.
 
 ```
 /plugin marketplace add Fizzl13/x402-doctor
@@ -24,6 +24,8 @@ The services are paid per call over [x402](https://x402.org) or MPP (USDC on Bas
 /plugin install presign-guard@fizzl
 /plugin install fizzl@fizzl
 ```
+
+With `fizzl` installed, buying a tool from x402 Forge takes one chat: search, try, buy and download. The wallet server asks you to sign in once (`/mcp` → `fizzl-wallet`); it never holds a key, and you sign each payment in your own wallet.
 
 **Any agent that reads skills:**
 
@@ -43,6 +45,7 @@ claude mcp add --transport http presign-guard https://presign-guard.fizzl.eu/mcp
 claude mcp add --transport http ichimoku-signal https://ichimoku-signal.fizzl.eu/mcp
 claude mcp add --transport http fizzl-buy https://buy.fizzl.eu/mcp
 claude mcp add --transport http x402-forge https://forge.fizzl.eu/mcp
+claude mcp add --transport http fizzl-wallet https://wallet.fizzl.eu/mcp
 ```
 
 ## Ground rules in every skill
