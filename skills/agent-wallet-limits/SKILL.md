@@ -27,7 +27,7 @@ The [Fizzl Agent Wallet](https://wallet.fizzl.eu) lets an agent pay for things w
 
 ```sh
 mkdir -p ~/.fizzl && (umask 077; printf 'Agent wallet key: '; stty -echo; read -r k; stty echo; echo; printf '%s\n' "$k" > ~/.fizzl/agent-key)
-claude mcp add wallet -e AGENT_KEY_FILE=$HOME/.fizzl/agent-key -e WALLET_SERVER_URL=https://wallet.fizzl.eu -e WALLET_SERVER_KEY=awk_… -- npx -y presign-guard-wallet-mcp@0.20.0
+claude mcp add wallet -e AGENT_KEY_FILE=$HOME/.fizzl/agent-key -e WALLET_SERVER_URL=https://wallet.fizzl.eu -e WALLET_SERVER_KEY=awk_… -- npx -y presign-guard-wallet-mcp@0.34.3
 ```
 
 The dashboard shows the same setup for Claude Desktop, Cursor and other MCP clients, with the current version.
